@@ -1,5 +1,3 @@
-// sa_matmul: "call it like a function" wrapper around mini_tpu_top.
-//
 //   C[N][N] (FP32) = A[N][K] (BF16) x B[K][N] (BF16)
 //
 // Hand it whole matrices, raise req, and wait for c_valid. The wrapper does
